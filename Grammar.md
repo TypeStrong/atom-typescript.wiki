@@ -1,0 +1,1 @@
+Since v12, this package doesn't provide a grammar, relying on [one that ships with Atom instead](https://github.com/atom/language-typescript). Issues about syntax highlighting should go either there, or upstream to [Microsoft's TextMate grammar](https://github.com/Microsoft/TypeScript-TmLanguage), which Atom's grammar is based on.
